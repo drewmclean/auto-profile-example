@@ -180,13 +180,19 @@ final class AppLaunchSimulator {
                 )
             }
 
-            // Analytics flush
+            // Analytics flush (HTTP + sync processing)
             group.addTask {
                 await signpostedInterval(
                     Signposters.httpRequest,
                     name: "HTTP Request",
                     message: "POST /api/v1/analytics/batch",
                     duration: p.jittered(p.analyticsFlush)
+                )
+                await signpostedInterval(
+                    Signposters.analyticsSync,
+                    name: "Analytics Sync",
+                    message: "batch upload + local purge",
+                    duration: p.jittered(p.analyticsSync)
                 )
             }
 

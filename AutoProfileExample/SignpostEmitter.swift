@@ -10,6 +10,7 @@ enum SignpostSubsystem {
     static let rendering = "com.example.autoprofile.rendering"
     static let imageProcessing = "com.example.autoprofile.image-processing"
     static let auth = "com.example.autoprofile.auth"
+    static let analytics = "com.example.autoprofile.analytics"
 }
 
 // MARK: - Category Constants
@@ -26,6 +27,7 @@ enum SignpostCategory {
     static let resize = "Resize"
     static let tokenRefresh = "TokenRefresh"
     static let login = "Login"
+    static let sync = "Sync"
 }
 
 // MARK: - Signposters (one per subsystem + category pair)
@@ -42,6 +44,7 @@ enum Signposters {
     static let imageResize = OSSignposter(subsystem: SignpostSubsystem.imageProcessing, category: SignpostCategory.resize)
     static let tokenRefresh = OSSignposter(subsystem: SignpostSubsystem.auth, category: SignpostCategory.tokenRefresh)
     static let login = OSSignposter(subsystem: SignpostSubsystem.auth, category: SignpostCategory.login)
+    static let analyticsSync = OSSignposter(subsystem: SignpostSubsystem.analytics, category: SignpostCategory.sync)
     static let poi = OSSignposter(subsystem: SignpostSubsystem.appLifecycle, category: .pointsOfInterest)
 }
 

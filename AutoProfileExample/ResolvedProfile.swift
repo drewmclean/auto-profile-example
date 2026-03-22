@@ -25,6 +25,7 @@ struct ResolvedProfile {
     let prefetchRequest: Int
     let analyticsFlush: Int
     let pushRegistration: Int
+    let analyticsSync: Int
 
     /// Maximum total simulation time in milliseconds.
     private static let maxTotalMs = 5000
@@ -56,6 +57,7 @@ struct ResolvedProfile {
         prefetchRequest = resolve(profile.prefetchRequest)
         analyticsFlush = resolve(profile.analyticsFlush)
         pushRegistration = resolve(profile.pushRegistration)
+        analyticsSync = resolve(profile.analyticsSync)
     }
 
     /// Returns a duration with ±10% jitter applied to the base value.
