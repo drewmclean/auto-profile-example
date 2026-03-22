@@ -18,8 +18,8 @@ struct SignpostProfile {
     var migrationCheck: ClosedRange<Int> = 20...30
     var persistentStore: ClosedRange<Int> = 70...110
     var cacheWarm: ClosedRange<Int> = 40...80
-    var feedFetch: ClosedRange<Int> = 150...210
-    var feedResponse: ClosedRange<Int> = 15...25
+    var feedFetch: ClosedRange<Int> = 250...350
+    var feedResponse: ClosedRange<Int> = 30...45
     var batchInsert: ClosedRange<Int> = 35...55
 
     // MARK: - Rendering
