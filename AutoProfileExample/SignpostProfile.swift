@@ -10,8 +10,8 @@ struct SignpostProfile {
     var featureFlags: ClosedRange<Int> = 35...65
 
     // MARK: - Auth
-    var tokenRefresh: ClosedRange<Int> = 80...120
-    var authValidate: ClosedRange<Int> = 200...300
+    var tokenRefresh: ClosedRange<Int> = 5...15
+    var authValidate: ClosedRange<Int> = 60...100
     var biometric: ClosedRange<Int> = 180...220
 
     // MARK: - Data Layer
