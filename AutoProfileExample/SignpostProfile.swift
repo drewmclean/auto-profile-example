@@ -15,8 +15,8 @@ struct SignpostProfile {
     var biometric: ClosedRange<Int> = 180...220
 
     // MARK: - Data Layer
-    var migrationCheck: ClosedRange<Int> = 20...30
-    var persistentStore: ClosedRange<Int> = 70...110
+    var migrationCheck: ClosedRange<Int> = 50...80
+    var persistentStore: ClosedRange<Int> = 160...220
     var cacheWarm: ClosedRange<Int> = 40...80
     var feedFetch: ClosedRange<Int> = 250...350
     var feedResponse: ClosedRange<Int> = 30...45
