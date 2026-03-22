@@ -28,8 +28,8 @@ struct SignpostProfile {
     var drawCells: ClosedRange<Int> = 30...50
 
     // MARK: - Image Pipeline
-    var imageDecode: ClosedRange<Int> = 15...60
-    var imageResize: ClosedRange<Int> = 10...30
+    var imageDecode: ClosedRange<Int> = 8...20
+    var imageResize: ClosedRange<Int> = 5...12
 
     // MARK: - Background Work
     var prefetchRequest: ClosedRange<Int> = 120...180
