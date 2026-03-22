@@ -35,6 +35,7 @@ struct SignpostProfile {
     var prefetchRequest: ClosedRange<Int> = 120...180
     var analyticsFlush: ClosedRange<Int> = 60...100
     var pushRegistration: ClosedRange<Int> = 40...80
+    var analyticsSync: ClosedRange<Int> = 150...250
 
     // MARK: - Presets
 
